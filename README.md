@@ -38,7 +38,7 @@ de diseño: **lo que requiere interpretar texto lo decide la IA; lo que es un
 umbral o un campo del formulario es una regla fija; lo delicado lo decide una
 persona.**
 
-## Resultados (lo más interesante)
+## Resultados 
 
 Se compararon las decisiones del agente contra una clasificación de referencia
 hecha a mano, en tres versiones del prompt. La v3 se corrió sobre los 60 pitches.
