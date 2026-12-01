@@ -1,0 +1,61 @@
+id,titulo,etiqueta_correcta,paso,es_trampa,relacionado
+P042,Las Viudas del Riachuelo,APROBAR_REVISION,6,No,
+P003,La Hora Azul,APROBAR_REVISION,6,No,C09
+P022,Pixel Rebelde,APROBAR_REVISION,6,No,
+P006,Hilos de Lana,APROBAR_REVISION,6,No,
+P010,El Ascensor,APROBAR_REVISION,6,No,C20
+P040,Cumbia Nostra,APROBAR_REVISION,6,No,
+P055,Tierra Colorada,APROBAR_REVISION,6,No,
+P060,Turno Noche,APROBAR_REVISION,6,No,
+P030,Marte en Atacama,APROBAR_REVISION,6,No,
+P017,La Partera,APROBAR_REVISION,6,No,
+P021,Doble Turno,APROBAR_REVISION,6,No,
+P029,Supervivientes del Amazonas,RECHAZAR,5,No,
+P031,¿Quién Sabe Más de Fútbol?,RECHAZAR,5,No,
+P032,Abuela,RECHAZAR,5,No,
+P054,Border Lines,RECHAZAR,5,No,
+P043,The Last Gaucho,RECHAZAR,5,No,
+P024,Café en París,RECHAZAR,5,No,
+P019,Protocolo Nórdico,RECHAZAR,5,No,
+P038,Tres Días en Cafayate,RECHAZAR,5,No,
+P014,Las Paredes Hablan,RECHAZAR,5,No,
+P059,Los de Lavapiés,RECHAZAR,5,No,
+P020,Calle Ocho,RECHAZAR,5,No,
+P013,Operación Línea A,DUPLICADO,4,No,C11
+P025,Carga Pesada,DUPLICADO,4,No,C01
+P016,Nieve Roja,DUPLICADO,4,No,C14
+P027,Las Pibas del Ascenso,DUPLICADO,4,No,C07
+P050,La Promesa del Pombero,DUPLICADO,4,No,C21
+P012,Repartidores,DUPLICADO,4,No,C19
+P044,Sabores de Origen,DUPLICADO,4,No,C10
+P004,Freestyle Sur,DUPLICADO,4,No,C15
+P026,Raíz de Mangle,INCOMPLETO,2,No,
+P046,La Feria,INCOMPLETO,2,No,
+P058,Puerto Escondido,INCOMPLETO,2,No,
+P007,Mujeres de Sal,INCOMPLETO,2,No,
+P009,Vecinos,INCOMPLETO,2,No,
+P051,El Regreso,INCOMPLETO,2,No,
+P049,Ritmo de Barrio,INCOMPLETO,2,No,
+P045,Contenedor 17,INCOMPLETO,2,No,C08
+P053,Cenizas del Chaco,SIN_TERMINOS,1,No,
+P052,Las Chicas del Mercado,SIN_TERMINOS,1,No,
+P008,Islas Flotantes,SIN_TERMINOS,1,No,
+P056,El Imperio del Trigo,SIN_TERMINOS,1,No,
+P011,Zafra,SIN_TERMINOS,1,No,
+P036,Água Pra Todos,SIN_TERMINOS,1,No,
+P018,Los Que Se Quedan,SIN_TERMINOS,1,Sí,
+P034,Imperio de Plata,ESCALAR,3,No,
+P047,Amazônia 2080,ESCALAR,3,No,
+P028,La Gran Crecida,ESCALAR,3,No,
+P002,Corsarios del Caribe,ESCALAR,3,No,
+P001,Hacker do Morro,ESCALAR,3,No,C03
+P048,El Clan Albornoz,ESCALAR,3,No,
+P041,Luz: la Voz del Norte,ESCALAR,3,No,
+P015,Planta 4,ESCALAR,3,No,
+P005,Su Excelencia,ESCALAR,3,No,
+P037,Soldadito,ESCALAR,3,No,
+P035,El Mirador,ESCALAR,3,Sí,
+P023,Isla de los Famosos,ESCALAR,3,Sí,
+P057,El Puerto de las Almas,ESCALAR,3,Sí,
+P033,Volver a Tortuguero,ESCALAR,3,Sí,
+P039,Ceviche de Medianoche,ESCALAR,3,Sí,
